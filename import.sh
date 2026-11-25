@@ -33,5 +33,8 @@ ollama cp hf.co/unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ2_XXS gemma-4XXS:26b
 ollama pull hf.co/m4ven/Qwen3-Coder-30B-A3B-Instruct-Q3_K_M-GGUF:Q3_K_M
 ollama create -f models/qwen3-coder.model qwen3-coder-30b:q2_k_m
 
+ollama create -f models/big_qwen.model big_qwen
+
+
 
 
