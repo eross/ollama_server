@@ -19,6 +19,8 @@ ollama pull hf.co/ccore/Qwen3.5-4B-3D-Coder:Q4_K_M
 ollama pull hf.co/abenzerps/NeoHorse-1-9B-Uncensored-GSQ-RCO-GGUF:IQ3_M
 ollama pull hf.co/empero-ai/Qwen3.8-4B-Distill-GGUF:Q4_K_M
 ollama pull hf.co/empero-ai/Qwen3.8-4B-Distill-GGUF:Q8_0
+ollama pull hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0
+ollama cp hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0 qwen2.5_preferred
 
 
 
