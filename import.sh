@@ -21,6 +21,9 @@ ollama pull hf.co/empero-ai/Qwen3.8-4B-Distill-GGUF:Q4_K_M
 ollama pull hf.co/empero-ai/Qwen3.8-4B-Distill-GGUF:Q8_0
 ollama pull hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0
 ollama cp hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0 qwen2.5_preferred
+ollama pull hf.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB:Q4_K_M
+ollama pull hf.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF:IQ2_S
+
 
 
 
