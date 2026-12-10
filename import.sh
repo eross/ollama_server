@@ -6,7 +6,6 @@ export OLAMA_HOST="${OLAMA_HOST:-0.0.0.0:1143}"
 ollama pull devstral-small-2:24b
 ollama pull gemma4:26b
 #ollama pull gpt-oss:20b
-ollama pull llama3.1:8b
 ollama pull qwen3.5:9b
 ollama pull qwen3.5:4b
 ollama pull qwen3.5:2b
@@ -23,6 +22,9 @@ ollama pull hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0
 ollama cp hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0 qwen2.5_preferred
 ollama pull hf.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB:Q4_K_M
 ollama pull hf.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF:IQ2_S
+ollama pull nanbeige/Nanbeige4.3-3B:q6_k
+ollama create -f models/nanbeige.model nanbeig4.3
+
 
 
 
