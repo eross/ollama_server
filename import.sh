@@ -24,6 +24,8 @@ ollama pull hf.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB:Q4_K_M
 ollama pull hf.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF:IQ2_S
 ollama pull hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q4_K_M
 ollama create -f models/nanbeige.model nanbeig4.3
+ollama pull hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M 
+ollama pull hf.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive:Q4_K_M
 
 
 
