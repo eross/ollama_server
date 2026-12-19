@@ -1,3 +1,3 @@
-FROM nanbeige/Nanbeige4.3-3B:q6_k   
-PARAMETER num_ctx 256000
+FROM hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q4_K_M
+PARAMETER num_ctx 140000
 PARAMETER num_predict -1

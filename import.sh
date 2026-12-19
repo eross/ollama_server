@@ -22,7 +22,7 @@ ollama pull hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0
 ollama cp hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0 qwen2.5_preferred
 ollama pull hf.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB:Q4_K_M
 ollama pull hf.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF:IQ2_S
-ollama pull nanbeige/Nanbeige4.3-3B:q6_k
+ollama pull hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q4_K_M
 ollama create -f models/nanbeige.model nanbeig4.3
 
 
