@@ -4,7 +4,6 @@ export OLAMA_HOST="${OLAMA_HOST:-0.0.0.0:1143}"
 # For wsl2 use 172.xx.xx.xx
 # Use the netstat -rn returned gateway address (usually ends in 0.1)
 ollama pull devstral-small-2:24b
-ollama pull gemma4:26b
 #ollama pull gpt-oss:20b
 ollama pull qwen3.5:9b
 ollama pull qwen3.5:4b
@@ -26,7 +25,7 @@ ollama pull hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q4_K_M
 ollama create -f models/nanbeige.model nanbeig4.3
 ollama pull hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M 
 ollama pull hf.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive:Q4_K_M
-
+ollama cp hf.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive:Q4_K_M gemma_aggressive
 
 
 
