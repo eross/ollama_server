@@ -26,6 +26,8 @@ ollama create -f models/nanbeige.model nanbeig4.3
 ollama pull hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M 
 ollama pull hf.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive:Q4_K_M
 ollama cp hf.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive:Q4_K_M gemma_aggressive
+ollama pull hf.co/unsloth/Muse-Glimmer-1.5-30B-GGUF:UD-IQ2_XXS
+ollama create -f muse-glimmer-1.5 muse_glimmer_1.5
 
 
 
